@@ -1,3 +1,3 @@
-# Proyecto 1 BI Grupo 5
+# Proyecto 1 BI - Grupo 5
 ***
 
