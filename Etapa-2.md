@@ -11,7 +11,7 @@ para un rol existente en alguna de ellas.
 * David Alejandro Fuquen Florez - 202021113
 * Valeria Caro Ramirez - 202111040
 
-## Entegrables
+## Entregables
 
 * documento
 * frontend
