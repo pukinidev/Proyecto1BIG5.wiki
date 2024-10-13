@@ -13,3 +13,7 @@ para un rol existente en alguna de ellas.
 
 ## Entegrables
 
+* documento
+* frontend
+* backend
+
