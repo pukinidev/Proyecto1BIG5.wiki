@@ -13,7 +13,7 @@ para un rol existente en alguna de ellas.
 
 ## Entregables
 
-* documento
+* [Documento](https://github.com/pukinidev/Proyecto1BIG5/blob/main/Etapa%201/Proy1Etapa1BI.ipynb)
 * frontend
 * backend
 
